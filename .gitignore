@@ -1,0 +1,5 @@
+# goapp/build.sh and cloud-build.sh output: the binary, PHP, and the PHP app copy
+/goapp/app
+/goapp/.php/
+/goapp/.classic/
+/.amp/
